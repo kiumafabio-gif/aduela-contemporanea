@@ -1094,7 +1094,7 @@ export default function TVDeskSite() {
                         {[
                             [
                                 t("", ""),
-                                "29,99 €",
+                                "",
                                 t("", ""),
                                 [
                                     t("", ""),
@@ -1106,7 +1106,7 @@ export default function TVDeskSite() {
                             ],
                             [
                                 t("", ""),
-                                "55,00 €",
+                                "",
                                 t("", ""),
                                 [
                                     t("", ""),
@@ -1119,7 +1119,7 @@ export default function TVDeskSite() {
                             ],
                             [
                                 t("", ""),
-                                "99,00 €",
+                                "",
                                 t("", ""),
                                 [
                                     t("", ""),
