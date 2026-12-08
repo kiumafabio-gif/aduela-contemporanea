@@ -56,62 +56,62 @@ export default function TVDeskSite() {
         enter = ease((p - 0.39) / 0.25),
         merge = ease((p - 0.72) / 0.24)
     const categories = isEnglish
-        ? ["Products", "Plans", "Partners", "More"]
-        : ["Produtos", "Planos", "Parceiros", "Mais"]
+        ? ["Products", "Services", "Partners", "Contact"]
+        : ["Produtos", "Serviços", "Parceiros", "Contactos"]
     const navCategoryIndices = [0, 1, 2, 3] as const
     const menus: Record<number, [string, string][]> = isEnglish
         ? {
               0: [
-                  ["TVDesk", "#produtos"],
-                  ["TVDesk App", "#app"],
-                  ["Market", "#servicos"],
-                  ["TVDesk Seal Contracts", "#contratos"],
+                  ["", "#produtos"],
+                  ["", "#app"],
+                  ["", "#servicos"],
+                  ["", "#contratos"],
               ],
               1: [
-                  ["Base plan", "#planos"],
-                  ["Grow TVDesk plan", "#planos"],
-                  ["Premium plan", "#planos"],
-                  ["Pay as you go", "#planos"],
+                  ["", "#planos"],
+                  ["", "#planos"],
+                  ["", "#planos"],
+                  ["", "#planos"],
               ],
               2: [
-                  ["TVDesk Partners", "#parceiros"],
-                  ["Become a partner", "#seja-parceiro"],
-                  ["Accounting", "#parceiros"],
-                  ["Law", "#parceiros"],
-                  ["Auto Repair Shop", "#parceiros"],
+                  ["", "#parceiros"],
+                  ["", "#seja-parceiro"],
+                  ["", "#parceiros"],
+                  ["", "#parceiros"],
+                  ["", "#parceiros"],
               ],
               3: [
-                  ["Industry news", "#noticias"],
-                  ["FAQ", "#faq"],
-                  ["Contact", "#contactos"],
-                  ["Legal information", "/legal#legal"],
+                  ["", "#noticias"],
+                  ["", "#faq"],
+                  ["", "#contactos"],
+                  ["", "/legal#legal"],
               ],
           }
         : {
               0: [
-                  ["TVDesk", "#produtos"],
-                  ["App TVDesk", "#app"],
-                  ["Market", "#servicos"],
-                  ["Contratos Selo TVDesk", "#contratos"],
+                  ["", "#produtos"],
+                  ["", "#app"],
+                  ["", "#servicos"],
+                  ["", "#contratos"],
               ],
               1: [
-                  ["Plano Base", "#planos"],
-                  ["Plano Grow TVDesk", "#planos"],
-                  ["Plano Premium", "#planos"],
-                  ["Sem plano", "#planos"],
+                  ["", "#planos"],
+                  ["", "#planos"],
+                  ["", "#planos"],
+                  ["", "#planos"],
               ],
               2: [
-                  ["Partners TVDesk", "#parceiros"],
-                  ["Seja parceiro", "#seja-parceiro"],
-                  ["Contabilidade", "#parceiros"],
-                  ["Advocacia", "#parceiros"],
-                  ["Oficina Mecânica", "#parceiros"],
+                  ["", "#parceiros"],
+                  ["", "#seja-parceiro"],
+                  ["", "#parceiros"],
+                  ["", "#parceiros"],
+                  ["", "#parceiros"],
               ],
               3: [
-                  ["Notícias do setor", "#noticias"],
-                  ["FAQ", "#faq"],
-                  ["Contactos", "#contactos"],
-                  ["Informação legal", "/legal#legal"],
+                  ["", "#noticias"],
+                  ["", "#faq"],
+                  ["", "#contactos"],
+                  ["", "/legal#legal"],
               ],
           }
     const menuId = React.useId(),
@@ -243,7 +243,7 @@ export default function TVDeskSite() {
                         />
                         <button
                             type="button"
-                            aria-label="TVDesk — início"
+                            aria-label="Aduela Contemporânea — início"
                             onClick={() => go(-1)}
                             style={{
                                 ...item,
@@ -529,7 +529,7 @@ export default function TVDeskSite() {
                                 fontSize: "clamp(14px,2vw,25px)",
                             }}
                         >
-                            TVDesk/
+                            Aduela/
                         </div>
                         <div
                             style={{
@@ -543,7 +543,7 @@ export default function TVDeskSite() {
                                 fontSize: "clamp(14px,2vw,25px)",
                             }}
                         >
-                            /Portugal
+                            /Contemporânea
                         </div>
                         {Array.from({ length: 15 }, (_, i) => {
                             const z = (i / 15 + p * 1.9) % 1
@@ -655,7 +655,7 @@ export default function TVDeskSite() {
                                     pointerEvents: "none",
                                 }}
                             >
-                                TVDesk / Market
+                                Aduela Contemporânea
                             </article>
                         </div>
                         <div
@@ -668,7 +668,7 @@ export default function TVDeskSite() {
                                 letterSpacing: 2,
                             }}
                         >
-                            {p < 0.97 ? "DESCE PARA AVANÇAR ↓" : "TVDesk"}
+                            {p < 0.97 ? "DESCE PARA AVANÇAR ↓" : "Aduela"}
                         </div>
                     </div>
                 </div>
@@ -758,7 +758,7 @@ export default function TVDeskSite() {
                             fontSize: 14,
                         }}
                     >
-                        {t("/ Motoristas", "/ Drivers")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="produtos"
@@ -771,10 +771,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {t(
-                            "Encontre a frota certa, sem pagar nada.",
-                            "Find the right fleet, free of charge."
-                        )}
+                        {t("", "")}
                     </h2>
                     <p
                         style={{
@@ -784,10 +781,7 @@ export default function TVDeskSite() {
                             lineHeight: 1.55,
                         }}
                     >
-                        {t(
-                            "Veja oportunidades reais, fale diretamente com as frotas e assine o contrato no telemóvel.",
-                            "Browse real opportunities, talk directly to fleets and sign your contract on your phone."
-                        )}
+                        {t("", "")}
                     </p>
                     <style>{`
                         .tv-driver-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; list-style:none; margin:30px 0 0; padding:0; }
@@ -802,32 +796,20 @@ export default function TVDeskSite() {
                     <ul className="tv-driver-grid">
                         {[
                             [
-                                t("100% gratuito", "100% free"),
-                                t(
-                                    "Criar conta, ver oportunidades, conversar com frotas e assinar contratos não custa nada ao motorista.",
-                                    "Drivers can create an account, browse opportunities, chat with fleets and sign contracts for free."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t("Frotas verificadas", "Verified fleets"),
-                                t(
-                                    "O ícone azul identifica as frotas cuja identidade e licença de operador TVDE foram confirmadas.",
-                                    "The blue badge identifies fleets whose identity and TVDE operator licence have been verified."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t("Contratos claros", "Clear contracts"),
-                                t(
-                                    "Leia e assine contratos Selo TVDesk no telemóvel. O PDF fica disponível depois de ambas as partes assinarem.",
-                                    "Read and sign TVDesk Seal contracts on your phone. The PDF becomes available once both parties have signed."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t("Notícias do setor", "Industry news"),
-                                t(
-                                    "Acompanhe as novidades do IMT, do Portal das Finanças e do Diário da República sobre TVDE, IUC, IVA, seguros e combustível.",
-                                    "Follow updates from Portugal’s mobility authority, tax portal and official gazette on TVDE, vehicle tax, VAT, insurance and fuel."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                         ].map(([title, description], index) => (
                             <li
@@ -890,9 +872,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {isEnglish
-                            ? "Contracts in minutes."
-                            : "Contratos em minutos."}
+                        {isEnglish ? "" : ""}
                     </h2>
                     <p
                         style={{
@@ -901,9 +881,7 @@ export default function TVDeskSite() {
                             fontSize: 18,
                         }}
                     >
-                        {isEnglish
-                            ? "Connect drivers, fleets and partners with confidence."
-                            : "Liga motoristas, frotas e parceiros com confiança."}
+                        {isEnglish ? "" : ""}
                     </p>
                 </section>
                 <section
@@ -934,7 +912,7 @@ export default function TVDeskSite() {
                             fontSize: 14,
                         }}
                     >
-                        {t("/ Frotas", "/ Fleets")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="servicos"
@@ -947,10 +925,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {t(
-                            "Contrate motoristas verificados mais depressa.",
-                            "Hire verified drivers faster."
-                        )}
+                        {t("", "")}
                     </h2>
                     <p
                         style={{
@@ -960,10 +935,7 @@ export default function TVDeskSite() {
                             lineHeight: 1.55,
                         }}
                     >
-                        {t(
-                            "Publique oportunidades, converse com motoristas e assine contratos eletronicamente.",
-                            "Post opportunities, talk to drivers and sign contracts electronically."
-                        )}
+                        {t("", "")}
                     </p>
                     <ul className="tv-driver-grid">
                         <li className="tv-driver-tile">
@@ -974,10 +946,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t(
-                                    "Publique e encontre motoristas",
-                                    "Post opportunities and find drivers"
-                                )}
+                                {t("", "")}
                             </h3>
                             <ul
                                 style={{
@@ -998,13 +967,10 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t("Market", "Marketplace")}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "Publique oportunidades com as condições, fotografias e vídeos da viatura.",
-                                        "Post opportunities with your vehicle details, terms, photos and videos."
-                                    )}
+                                    {t("", "")}
                                 </li>
                                 <li>
                                     <strong
@@ -1013,16 +979,10 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t(
-                                            "Motoristas verificados",
-                                            "Verified drivers"
-                                        )}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "Identifique perfis com documentação validada e converse com os candidatos para marcar uma entrevista.",
-                                        "Identify profiles with verified documents and chat with candidates to arrange an interview."
-                                    )}
+                                    {t("", "")}
                                 </li>
                             </ul>
                         </li>
@@ -1034,10 +994,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t(
-                                    "Formalize a contratação",
-                                    "Finalise the hire"
-                                )}
+                                {t("", "")}
                             </h3>
                             <ul
                                 style={{
@@ -1058,16 +1015,10 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t(
-                                            "Contratos Selo TVDesk",
-                                            "TVDesk Seal contracts"
-                                        )}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "Use modelos de prestação de serviços ou de trabalho e envie o contrato para assinatura eletrónica.",
-                                        "Use service or employment agreement templates and send the contract for electronic signature."
-                                    )}
+                                    {t("", "")}
                                 </li>
                                 <li>
                                     <strong
@@ -1076,16 +1027,10 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t(
-                                            "Assine no telemóvel",
-                                            "Sign on your phone"
-                                        )}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "Depois de ambas as partes assinarem, o PDF fica disponível na plataforma.",
-                                        "Once both parties sign, the PDF is available on the platform."
-                                    )}
+                                    {t("", "")}
                                 </li>
                             </ul>
                         </li>
@@ -1119,7 +1064,7 @@ export default function TVDeskSite() {
                             fontSize: 14,
                         }}
                     >
-                        {t("/ Planos", "/ Plans")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="planos"
@@ -1132,10 +1077,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {t(
-                            "Escolha o plano da sua frota.",
-                            "Choose your fleet's plan."
-                        )}
+                        {t("", "")}
                     </h2>
                     <p
                         style={{
@@ -1145,111 +1087,48 @@ export default function TVDeskSite() {
                             lineHeight: 1.55,
                         }}
                     >
-                        {t(
-                            "Mensais, sem fidelização. Pode mudar de plano ou cancelar quando quiser. Quanto maior o plano, mais alto aparece no Market.",
-                            "Monthly, no lock-in. Change or cancel whenever you want. The higher the plan, the higher you appear in the Market."
-                        )}
+                        {t("", "")}
                     </p>
                     <style>{".tv-plan-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; list-style:none; margin:30px 0 0; padding:0; } @container tv-drivers (max-width:720px) { .tv-plan-grid { grid-template-columns:minmax(0,1fr); gap:10px; } } .tv-plan-tile ul { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:7px; } .tv-plan-tile li { font-size:15px; line-height:1.45; color:#DDD4C7; padding-left:16px; position:relative; } .tv-plan-tile li::before { content:'·'; position:absolute; left:4px; color:#EEB663; } .tv-plan-cta { display:inline-block; margin-top:18px; padding:11px 20px; border-radius:999px; font-size:15px; font-weight:600; text-decoration:none; color:#120C04; background:#EEB663; } .tv-plan-note { margin-top:18px; border-radius:20px; border:1px solid #d8e4ea; background:#f6fafc; padding:clamp(20px,3vw,30px); }"}</style>
                     <ul className="tv-plan-grid">
                         {[
                             [
-                                t("Plano Base", "Base plan"),
+                                t("", ""),
                                 "29,99 €",
-                                t(
-                                    "IVA incluído (24,38 € + 5,61 € de IVA)",
-                                    "VAT included (€24.38 + €5.61 VAT)"
-                                ),
+                                t("", ""),
                                 [
-                                    t(
-                                        "7 contratos Selo TVDesk por mês",
-                                        "7 TVDesk Seal contracts per month"
-                                    ),
-                                    t(
-                                        "5 dias de destaque de anúncio por mês",
-                                        "5 days of ad highlight per month"
-                                    ),
-                                    t(
-                                        "Até 7 entrevistas por videochamada por mês, de até 15 min cada",
-                                        "Up to 7 video-call interviews per month, up to 15 min each"
-                                    ),
-                                    t(
-                                        "Feeds News e Breaking News",
-                                        "News and Breaking News feeds"
-                                    ),
-                                    t(
-                                        "5 % de desconto nos parceiros TVDesk",
-                                        "5% off with TVDesk partners"
-                                    ),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
                                 ],
                             ],
                             [
-                                t("Plano Grow TVDesk", "Grow TVDesk plan"),
+                                t("", ""),
                                 "55,00 €",
-                                t(
-                                    "IVA incluído (44,72 € + 10,28 € de IVA)",
-                                    "VAT included (€44.72 + €10.28 VAT)"
-                                ),
+                                t("", ""),
                                 [
-                                    t(
-                                        "14 contratos Selo TVDesk por mês",
-                                        "14 TVDesk Seal contracts per month"
-                                    ),
-                                    t(
-                                        "10 dias de destaque de anúncio por mês",
-                                        "10 days of ad highlight per month"
-                                    ),
-                                    t(
-                                        "Até 14 entrevistas por videochamada por mês, de até 30 min cada",
-                                        "Up to 14 video-call interviews per month, up to 30 min each"
-                                    ),
-                                    t(
-                                        "Feeds News e Breaking News",
-                                        "News and Breaking News feeds"
-                                    ),
-                                    t(
-                                        "10 % de desconto nos parceiros TVDesk",
-                                        "10% off with TVDesk partners"
-                                    ),
-                                    t(
-                                        "Painel TVDesk (brevemente)",
-                                        "TVDesk Panel (coming soon)"
-                                    ),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
                                 ],
                             ],
                             [
-                                t("Plano Premium", "Premium plan"),
+                                t("", ""),
                                 "99,00 €",
-                                t(
-                                    "IVA incluído (80,49 € + 18,51 € de IVA)",
-                                    "VAT included (€80.49 + €18.51 VAT)"
-                                ),
+                                t("", ""),
                                 [
-                                    t(
-                                        "21 contratos Selo TVDesk por mês",
-                                        "21 TVDesk Seal contracts per month"
-                                    ),
-                                    t(
-                                        "15 dias de destaque de anúncio por mês",
-                                        "15 days of ad highlight per month"
-                                    ),
-                                    t(
-                                        "Até 21 entrevistas por videochamada por mês, de até 1 hora cada",
-                                        "Up to 21 video-call interviews per month, up to 1 hour each"
-                                    ),
-                                    t(
-                                        "Feeds News e Breaking News",
-                                        "News and Breaking News feeds"
-                                    ),
-                                    t(
-                                        "15 % de desconto nos parceiros TVDesk",
-                                        "15% off with TVDesk partners"
-                                    ),
-                                    t(
-                                        "Painel TVDesk Pro (brevemente)",
-                                        "TVDesk Pro Panel (coming soon)"
-                                    ),
-                                    t("Topo do Market", "Top of the Market"),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
+                                    t("", ""),
                                 ],
                             ],
                         ].map(([nome, preco, iva, itens]) => (
@@ -1280,7 +1159,7 @@ export default function TVDeskSite() {
                                             color: "#DDD4C7",
                                         }}
                                     >
-                                        {t(" / mês", " / month")}
+                                        {t("", "")}
                                     </span>
                                 </p>
                                 <p
@@ -1298,7 +1177,7 @@ export default function TVDeskSite() {
                                     ))}
                                 </ul>
                                 <a className="tv-plan-cta" href="#app">
-                                    {t("Subscrever na app", "Subscribe in the app")}
+                                    {t("", "")}
                                 </a>
                             </li>
                         ))}
@@ -1312,10 +1191,7 @@ export default function TVDeskSite() {
                                 color: "#090b0d",
                             }}
                         >
-                            {t(
-                                "Sem plano? Pague só o que usa.",
-                                "No plan? Pay only for what you use."
-                            )}
+                            {t("", "")}
                         </h3>
                         <p
                             style={{
@@ -1325,10 +1201,7 @@ export default function TVDeskSite() {
                                 color: "#3c4a52",
                             }}
                         >
-                            {t(
-                                "Contrato Selo TVDesk: 4,99 € por contrato enviado para assinatura (IVA incluído). Destaque de anúncio avulso: 4 dias por 4,99 € · 8 dias por 8,99 € · 15 dias por 14,99 € (IVA incluído). Os anúncios destacados são identificados como “Destaque”.",
-                                "TVDesk Seal contract: €4.99 per contract sent for signature (VAT included). One-off ad highlight: 4 days for €4.99 · 8 days for €8.99 · 15 days for €14.99 (VAT included). Highlighted ads are labelled “Destaque”."
-                            )}
+                            {t("", "")}
                         </p>
                         <p
                             style={{
@@ -1338,28 +1211,19 @@ export default function TVDeskSite() {
                                 color: "#5c6b73",
                             }}
                         >
-                            {t(
-                                "Pagamento com cartão (renovação automática), Apple Pay, MB WAY ou Multibanco. Os benefícios renovam-se todos os meses e não acumulam. ",
-                                "Pay by card (auto-renewing), Apple Pay, MB WAY or Multibanco. Benefits renew every month and do not roll over. "
-                            )}
+                            {t("", "")}
                             <a
                                 href="/legal#condicoes-planos"
                                 style={{ color: "#7A541A" }}
                             >
-                                {t(
-                                    "Condições dos Planos e Serviços Pagos",
-                                    "Plans and Paid Services Terms"
-                                )}
+                                {t("", "")}
                             </a>
                             {" · "}
                             <a
                                 href="/legal#condicoes-pagamento"
                                 style={{ color: "#7A541A" }}
                             >
-                                {t(
-                                    "Condições de Serviço e Pagamento",
-                                    "Service and Payment Terms"
-                                )}
+                                {t("", "")}
                             </a>
                         </p>
                     </div>
@@ -1396,9 +1260,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {isEnglish
-                            ? "The TVDesk ecosystem."
-                            : "O ecossistema TVDesk."}
+                        {isEnglish ? "" : ""}
                     </h2>
                     <p
                         style={{
@@ -1407,9 +1269,7 @@ export default function TVDeskSite() {
                             fontSize: 18,
                         }}
                     >
-                        {isEnglish
-                            ? "More opportunity, less uncertainty."
-                            : "Mais oportunidades, menos incerteza."}
+                        {isEnglish ? "" : ""}
                     </p>
                 </section>
                 <section
@@ -1440,7 +1300,7 @@ export default function TVDeskSite() {
                             fontSize: 14,
                         }}
                     >
-                        {t("/ Parceiros", "/ Partners")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="parceiros"
@@ -1453,10 +1313,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {t(
-                            "Chegue a motoristas e frotas TVDE.",
-                            "Reach TVDE drivers and fleets."
-                        )}
+                        {t("", "")}
                     </h2>
                     <p
                         style={{
@@ -1466,10 +1323,7 @@ export default function TVDeskSite() {
                             lineHeight: 1.55,
                         }}
                     >
-                        {t(
-                            "Ofereça descontos aos utilizadores TVDesk e receba pedidos de orçamento no seu portal.",
-                            "Offer discounts to TVDesk users and receive quote requests in your portal."
-                        )}
+                        {t("", "")}
                     </p>
                     <ul
                         className="tv-driver-grid"
@@ -1483,10 +1337,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t(
-                                    "Seja parceiro TVDesk",
-                                    "Become a TVDesk partner"
-                                )}
+                                {t("", "")}
                             </h3>
                             <ul
                                 style={{
@@ -1507,16 +1358,10 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t(
-                                            "Pedidos de orçamento",
-                                            "Quote requests"
-                                        )}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "Receba pedidos de motoristas e frotas interessados nos seus serviços. Consulte o histórico no seu portal e receba uma cópia por email.",
-                                        "Get requests from drivers and fleets interested in your services. View the history in your portal and receive a copy by email."
-                                    )}
+                                    {t("", "")}
                                 </li>
                                 <li>
                                     <strong
@@ -1525,16 +1370,10 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t(
-                                            "Descontos na app",
-                                            "In-app discounts"
-                                        )}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "O seu código de desconto pode aparecer na app para utilizadores com plano.",
-                                        "Your discount code can appear in the app for users with a plan."
-                                    )}
+                                    {t("", "")}
                                 </li>
                                 <li>
                                     <strong
@@ -1543,20 +1382,14 @@ export default function TVDeskSite() {
                                             fontWeight: 550,
                                         }}
                                     >
-                                        {t(
-                                            "Áreas de parceria",
-                                            "Partnership sectors"
-                                        )}
+                                        {t("", "")}
                                     </strong>
                                     <br />
-                                    {t(
-                                        "Contabilidade, advocacia, oficinas, pneus, seguros, bancos, escolas de condução e serviços de registo.",
-                                        "Accounting, legal services, workshops, tyres, insurance, banks, driving schools and registration services."
-                                    )}
+                                    {t("", "")}
                                 </li>
                             </ul>
                             <a
-                                href="mailto:geral@tvdesk.pt?subject=Parceria%20TVDesk"
+                                href="mailto:geral@aduelacontemporanea.pt?subject=Contacto"
                                 style={{
                                     display: "inline-block",
                                     marginTop: 24,
@@ -1568,10 +1401,7 @@ export default function TVDeskSite() {
                                     textUnderlineOffset: 4,
                                 }}
                             >
-                                {t(
-                                    "Contactar sobre parcerias",
-                                    "Ask about partnerships"
-                                )}
+                                {t("", "")}
                             </a>
                         </li>
                     </ul>
@@ -1579,39 +1409,39 @@ export default function TVDeskSite() {
                     <ul className="tv-plan-grid tv-partner-ads" style={{ marginTop: 24 }}>
                         <li className="tv-driver-tile tv-plan-tile">
                             <h3 style={{ margin: "0 0 4px", fontSize: 21, fontWeight: 500 }}>
-                                {t("Anúncio grátis", "Free ad")}
+                                {t("", "")}
                             </h3>
-                            <p style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>{t("0 €", "€0")}</p>
+                            <p style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>{t("", "")}</p>
                             <p style={{ margin: "4px 0 0", fontSize: 13, color: "#B2AA9F" }}>
-                                {t("Sem custos, sem prazo", "No cost, no time limit")}
+                                {t("", "")}
                             </p>
                             <ul>
-                                <li>{t("Anúncio na lista do Mercado da app", "Ad in the app Market list")}</li>
-                                <li>{t("Fotos e vídeo do seu serviço", "Photos and video of your service")}</li>
-                                <li>{t("Quem toca no anúncio pede-lhe orçamento", "Anyone who taps the ad can request a quote")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
                             </ul>
                             <a className="tv-plan-cta" href="#seja-parceiro">
-                                {t("Pedir acesso ao Portal", "Request Portal access")}
+                                {t("", "")}
                             </a>
                         </li>
                         <li className="tv-driver-tile tv-plan-tile">
                             <h3 style={{ margin: "0 0 4px", fontSize: 21, fontWeight: 500 }}>
-                                {t("Destaque de anúncio", "Ad highlight")}
+                                {t("", "")}
                             </h3>
-                            <p style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>{t("desde 4,99 €", "from €4.99")}</p>
+                            <p style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>{t("", "")}</p>
                             <p style={{ margin: "4px 0 0", fontSize: 13, color: "#B2AA9F" }}>
-                                {t("IVA incluído · pagamento único, sem renovação", "VAT included · one-off payment, no renewal")}
+                                {t("", "")}
                             </p>
                             <ul>
-                                <li>{t("4 dias — 4,99 €", "4 days — €4.99")}</li>
-                                <li>{t("8 dias — 8,99 €", "8 days — €8.99")}</li>
-                                <li>{t("15 dias — 14,99 €", "15 days — €14.99")}</li>
-                                <li>{t("Aparece nos destaques do Mercado", "Shown in the Market highlights")}</li>
-                                <li>{t("Com vídeo, também nos reels do Início", "With a video, also in the Home reels")}</li>
-                                <li>{t("Identificado como “Patrocinado”", "Labelled “Patrocinado” (Sponsored)")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
+                                <li>{t("", "")}</li>
                             </ul>
                             <a className="tv-plan-cta" href="https://partners.tvdesk.pt/#entrar">
-                                {t("Destacar pelo Portal", "Highlight via the Portal")}
+                                {t("", "")}
                             </a>
                         </li>
                     </ul>
@@ -1643,7 +1473,7 @@ export default function TVDeskSite() {
                             fontSize: 12,
                         }}
                     >
-                        {t("05 / SEJA PARCEIRO", "05 / BECOME A PARTNER")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="seja-parceiro"
@@ -1654,7 +1484,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {t("Seja parceiro.", "Become a partner.")}
+                        {t("", "")}
                     </h2>
                     <p
                         style={{
@@ -1665,10 +1495,7 @@ export default function TVDeskSite() {
                             margin: 0,
                         }}
                     >
-                        {t(
-                            "Deixe os seus dados e entramos em contacto em até 2 dias úteis.",
-                            "Leave your details and we will get in touch within 2 working days."
-                        )}
+                        {t("", "")}
                     </p>
                     <FormularioParceiro isEnglish={isEnglish} />
                 </section>
@@ -1704,9 +1531,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {isEnglish
-                            ? "Technology that moves you."
-                            : "Tecnologia para avançar."}
+                        {isEnglish ? "" : ""}
                     </h2>
                     <p
                         style={{
@@ -1715,9 +1540,7 @@ export default function TVDeskSite() {
                             fontSize: 18,
                         }}
                     >
-                        {isEnglish
-                            ? "A Portuguese platform for professional mobility."
-                            : "Uma plataforma portuguesa para a mobilidade profissional."}
+                        {isEnglish ? "" : ""}
                     </p>
                 </section>
                 <section
@@ -1748,7 +1571,7 @@ export default function TVDeskSite() {
                             fontSize: 14,
                         }}
                     >
-                        {t("/ Perguntas frequentes", "/ Frequently asked questions")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="faq"
@@ -1767,84 +1590,36 @@ export default function TVDeskSite() {
                     <div className="tv-faq">
                         {[
                             [
-                                t(
-                                    "A TVDesk é gratuita para motoristas?",
-                                    "Is TVDesk free for drivers?"
-                                ),
-                                t(
-                                    "Sim. Criar conta, ver oportunidades, conversar com frotas e assinar contratos é sempre gratuito para motoristas. Só os gestores de frota pagam, por contrato ou com um plano.",
-                                    "Yes. Creating an account, browsing opportunities, talking to fleets and signing contracts is always free for drivers. Only fleet managers pay, per contract or with a plan."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "O que significa o ícone azul de verificado?",
-                                    "What does the blue verified icon mean?"
-                                ),
-                                t(
-                                    "Que a identidade foi confirmada pela Stripe Identity (documento e selfie) e que os documentos exigidos foram aprovados pela TVDesk e estão dentro da validade: carta de condução, certificado TVDE e registo criminal no caso dos motoristas; licença de operador TVDE, certidão permanente e sede no caso das frotas.",
-                                    "That identity was confirmed by Stripe Identity (document and selfie) and the required documents were approved by TVDesk and are still valid: driving licence, TVDE certificate and criminal record for drivers; TVDE operator licence, company registration and registered office for fleets."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "Os contratos assinados na TVDesk são válidos?",
-                                    "Are contracts signed on TVDesk valid?"
-                                ),
-                                t(
-                                    "Os contratos Selo TVDesk usam assinatura eletrónica simples, que tem efeitos jurídicos e pode ser usada como prova (Regulamento eIDAS). Não é uma assinatura qualificada nem a Chave Móvel Digital. Os modelos são genéricos; o conteúdo final é da responsabilidade das partes.",
-                                    "TVDesk Seal contracts use a simple electronic signature, which has legal effect and can be used as evidence (eIDAS Regulation). It is not a qualified signature nor the Portuguese Chave Móvel Digital. The templates are generic; the final content is the parties' responsibility."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "A TVDesk é empregadora ou operador TVDE?",
-                                    "Is TVDesk an employer or a TVDE operator?"
-                                ),
-                                t(
-                                    "Não. A TVDesk é uma plataforma que liga motoristas e frotas; não seleciona candidatos nem é parte nos contratos. A empresa que gere a TVDesk tem também, fora da plataforma, atividade de operador TVDE; se a sua frota usar a TVDesk, segue exatamente as mesmas regras que as outras frotas.",
-                                    "No. TVDesk is a platform connecting drivers and fleets; it does not select candidates and is not a party to the contracts. The company behind TVDesk also operates as a TVDE operator outside the platform; if its fleet uses TVDesk, it follows exactly the same rules as any other fleet."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "Como funciona a ordem dos anúncios no Market?",
-                                    "How does the ordering of ads in the Market work?"
-                                ),
-                                t(
-                                    "No topo ficam os anúncios em destaque de frotas Premium, no máximo 7 dias seguidos por destaque. A seguir vêm os restantes destaques (planos Grow e Base, destaques pagos à parte e anúncios pagos de parceiros TVDesk) e depois os anúncios sem destaque, pela ordem do plano da frota (Premium, Grow, Base e sem plano). Dentro de cada grupo a ordem alterna para dar visibilidade equivalente. Os anúncios pagos são identificados.",
-                                    "At the top are highlighted ads from Premium fleets, for at most 7 consecutive days per highlight. Next come the other highlights (Grow and Base plans, one-off paid highlights and paid ads from TVDesk partners), then ads without a highlight, ordered by the fleet's plan (Premium, Grow, Base and no plan). Within each group the order rotates to give equivalent visibility. Paid ads are labelled."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "Posso cancelar o plano quando quiser?",
-                                    "Can I cancel my plan whenever I want?"
-                                ),
-                                t(
-                                    "Sim, a qualquer momento na app, sem custos. O plano fica ativo até ao fim do período já pago. Na primeira subscrição, se cancelar nos primeiros 14 dias sem ter usado nenhum benefício, devolvemos o valor total.",
-                                    "Yes, at any time in the app, at no cost. The plan stays active until the end of the period already paid for. On a first subscription, if you cancel within 14 days without having used any benefit, we refund the full amount."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "Que formas de pagamento aceitam?",
-                                    "Which payment methods do you accept?"
-                                ),
-                                t(
-                                    "Cartão (com renovação automática), Apple Pay, MB WAY e Multibanco. Os pagamentos são processados pela Viva.com e é emitida fatura com o NIF que indicar.",
-                                    "Card (auto-renewing), Apple Pay, MB WAY and Multibanco. Payments are processed by Viva.com and an invoice is issued with the tax number you provide."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                             [
-                                t(
-                                    "Onde ficam guardados os meus dados?",
-                                    "Where is my data stored?"
-                                ),
-                                t(
-                                    "Na União Europeia (servidores em Paris), com acesso protegido por utilizador. O registo criminal e os comprovativos são apagados 30 dias depois da análise.",
-                                    "In the European Union (servers in Paris), with per-user access control. Criminal records and supporting documents are deleted 30 days after review."
-                                ),
+                                t("", ""),
+                                t("", ""),
                             ],
                         ].map(([pergunta, resposta]) => (
                             <details key={pergunta}>
@@ -1864,10 +1639,7 @@ export default function TVDeskSite() {
                             href="/legal#privacidade"
                             style={{ color: "#7A541A" }}
                         >
-                            {t(
-                                "Saiba mais na Política de Privacidade",
-                                "Read more in the Privacy Policy"
-                            )}
+                            {t("", "")}
                         </a>
                     </p>
                 </section>
@@ -1898,7 +1670,7 @@ export default function TVDeskSite() {
                             fontSize: 12,
                         }}
                     >
-                        {t("07 / CONTACTOS", "07 / CONTACT")}
+                        {t("", "")}
                     </p>
                     <h2
                         id="contactos"
@@ -1909,7 +1681,7 @@ export default function TVDeskSite() {
                             margin: "24px 0",
                         }}
                     >
-                        {t("Fale connosco.", "Talk to us.")}
+                        {t("", "")}
                     </h2>
                     <ul className="tv-driver-grid">
                         <li className="tv-driver-tile">
@@ -1920,7 +1692,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t("Apoio", "Support")}
+                                {t("", "")}
                             </h3>
                             <p
                                 style={{
@@ -1930,16 +1702,13 @@ export default function TVDeskSite() {
                                     lineHeight: 1.5,
                                 }}
                             >
-                                {t(
-                                    "Dúvidas, pagamentos e reclamações.",
-                                    "Questions, payments and complaints."
-                                )}
+                                {t("", "")}
                                 <br />
                                 <a
-                                    href="mailto:apoio@tvdesk.pt"
+                                    href="mailto:geral@aduelacontemporanea.pt"
                                     style={{ color: "#b9e7ff" }}
                                 >
-                                    apoio@tvdesk.pt
+                                    geral@aduelacontemporanea.pt
                                 </a>
                             </p>
                         </li>
@@ -1951,7 +1720,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t("Parcerias", "Partnerships")}
+                                {t("", "")}
                             </h3>
                             <p
                                 style={{
@@ -1961,19 +1730,13 @@ export default function TVDeskSite() {
                                     lineHeight: 1.5,
                                 }}
                             >
-                                {t(
-                                    "Quer oferecer descontos aos utilizadores?",
-                                    "Want to offer discounts to users?"
-                                )}
+                                {t("", "")}
                                 <br />
                                 <a
                                     href="#seja-parceiro"
                                     style={{ color: "#b9e7ff" }}
                                 >
-                                    {t(
-                                        "Formulário Seja parceiro",
-                                        "Become a partner form"
-                                    )}
+                                    {t("", "")}
                                 </a>
                             </p>
                         </li>
@@ -1985,7 +1748,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t("Morada", "Address")}
+                                {t("", "")}
                             </h3>
                             <p
                                 style={{
@@ -2011,7 +1774,7 @@ export default function TVDeskSite() {
                                     fontWeight: 500,
                                 }}
                             >
-                                {t("Obter a app", "Get the app")}
+                                {t("", "")}
                             </h3>
                             <p
                                 style={{
@@ -2021,10 +1784,7 @@ export default function TVDeskSite() {
                                     lineHeight: 1.5,
                                 }}
                             >
-                                {t(
-                                    "Em breve na App Store e no Google Play. Funciona também no navegador do telemóvel, do tablet e do computador.",
-                                    "Coming soon to the App Store and Google Play. It also works in the browser on phone, tablet and computer."
-                                )}
+                                {t("", "")}
                             </p>
                         </li>
                     </ul>
@@ -2042,17 +1802,14 @@ export default function TVDeskSite() {
                             href="https://www.livroreclamacoes.pt"
                             style={{ color: "#b9e7ff" }}
                         >
-                            {t(
-                                "Livro de Reclamações Eletrónico",
-                                "Electronic Complaints Book"
-                            )}
+                            {t("", "")}
                         </a>
                         {" · "}
                         <a
                             href="/legal#legal"
                             style={{ color: "#b9e7ff" }}
                         >
-                            {t("Informação legal", "Legal information")}
+                            {t("", "")}
                         </a>
                     </p>
                 </section>
@@ -2108,27 +1865,21 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
         ) {
             setEstado("erro")
             setAviso(
-                t(
-                    "Preencha a empresa, a área e um email válido.",
-                    "Please fill in the company, the area and a valid email."
-                )
+                t("", "")
             )
             return
         }
         if (d.nipc && !/^\d{9}$/.test(String(d.nipc))) {
             setEstado("erro")
             setAviso(
-                t("O NIPC tem 9 algarismos.", "The tax number has 9 digits.")
+                t("", "")
             )
             return
         }
         if (!d.consent) {
             setEstado("erro")
             setAviso(
-                t(
-                    "Para continuar, aceite a Política de Privacidade.",
-                    "To continue, please accept the Privacy Policy."
-                )
+                t("", "")
             )
             return
         }
@@ -2152,18 +1903,12 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
             form.reset()
             setEstado("ok")
             setAviso(
-                t(
-                    "Obrigado! Recebemos o seu pedido e entramos em contacto em breve.",
-                    "Thank you! We have received your request and will be in touch shortly."
-                )
+                t("", "")
             )
         } else {
             setEstado("erro")
             setAviso(
-                t(
-                    "Não foi possível enviar. Tente de novo ou escreva para apoio@tvdesk.pt.",
-                    "We could not send it. Please try again or write to apoio@tvdesk.pt."
-                )
+                t("", "")
             )
         }
     }
@@ -2174,21 +1919,21 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
             <div className="tv-form">
                 <div>
                     <label htmlFor="p-empresa">
-                        {t("Empresa *", "Company *")}
+                        {t("", "")}
                     </label>
                     <input id="p-empresa" name="empresa" maxLength={120} />
                 </div>
                 <div>
                     <label htmlFor="p-nipc">
-                        {t("NIPC", "Tax number")}
+                        {t("", "")}
                     </label>
                     <input id="p-nipc" name="nipc" inputMode="numeric" maxLength={9} />
                 </div>
                 <div>
-                    <label htmlFor="p-area">{t("Área *", "Area *")}</label>
+                    <label htmlFor="p-area">{t("", "")}</label>
                     <select id="p-area" name="area" defaultValue="">
                         <option value="" disabled>
-                            {t("Escolha…", "Choose…")}
+                            {t("", "")}
                         </option>
                         {areas.map((a) => (
                             <option key={a} value={a}>
@@ -2198,18 +1943,18 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
                     </select>
                 </div>
                 <div>
-                    <label htmlFor="p-zona">{t("Zona", "Area covered")}</label>
+                    <label htmlFor="p-zona">{t("", "")}</label>
                     <input id="p-zona" name="zona" maxLength={80} />
                 </div>
                 <div>
                     <label htmlFor="p-contacto">
-                        {t("Nome de contacto", "Contact name")}
+                        {t("", "")}
                     </label>
                     <input id="p-contacto" name="contacto" maxLength={120} />
                 </div>
                 <div>
                     <label htmlFor="p-telefone">
-                        {t("Telefone", "Phone")}
+                        {t("", "")}
                     </label>
                     <input id="p-telefone" name="telefone" maxLength={40} />
                 </div>
@@ -2223,7 +1968,7 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
                 </div>
                 <div className="span2">
                     <label htmlFor="p-mensagem">
-                        {t("Mensagem", "Message")}
+                        {t("", "")}
                     </label>
                     <textarea id="p-mensagem" name="mensagem" rows={3} maxLength={1200} />
                 </div>
@@ -2231,12 +1976,9 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
             <label className="tv-consent">
                 <input type="checkbox" name="consent" />
                 <span>
-                    {t(
-                        "Aceito que a TVDesk use estes dados para responder ao pedido de parceria, nos termos da ",
-                        "I agree that TVDesk may use these details to answer this partnership request, under the "
-                    )}
+                    {t("", "")}
                     <a href="/legal#privacidade" style={{ color: "#b9e7ff" }}>
-                        {t("Política de Privacidade", "Privacy Policy")}
+                        {t("", "")}
                     </a>
                     .
                 </span>
@@ -2247,8 +1989,8 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
                 disabled={estado === "a-enviar"}
             >
                 {estado === "a-enviar"
-                    ? t("A enviar…", "Sending…")
-                    : t("Enviar pedido", "Send request")}
+                    ? t("", "")
+                    : t("", "")}
             </button>
             {aviso ? (
                 <p
@@ -2310,54 +2052,54 @@ function TVDeskFooter({ isEnglish }: { isEnglish: boolean }) {
     const mobile = width < 600
     const columns = [
         {
-            title: isEnglish ? "Products" : "Produtos",
+            title: isEnglish ? "" : "",
             items: isEnglish
-                ? ["TVDesk", "TVDesk App", "Market", "TVDesk Seal Contracts"]
-                : ["TVDesk", "App TVDesk", "Market", "Contratos Selo TVDesk"],
+                ? ["", "", "", ""]
+                : ["", "", "", ""],
         },
         {
-            title: isEnglish ? "Services" : "Serviços",
+            title: isEnglish ? "" : "",
             items: [
                 ...(isEnglish
-                    ? ["Drivers", "Fleets", "Plans", "Industry news"]
-                    : ["Motoristas", "Frotas", "Planos", "Notícias do setor"]),
+                    ? ["", "", "", ""]
+                    : ["", "", "", ""]),
             ],
         },
         {
-            title: isEnglish ? "Partners" : "Parceiros",
+            title: isEnglish ? "" : "",
             items: [
                 ...(isEnglish
                     ? [
-                          "TVDesk Partners",
-                          "Banks",
-                          "Accounting",
-                          "Law",
-                          "Auto Repair Shop",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
                       ]
                     : [
-                          "Partners TVDesk",
-                          "Bancos",
-                          "Contabilidade",
-                          "Advocacia",
-                          "Oficina Mecânica",
+                          "",
+                          "",
+                          "",
+                          "",
+                          "",
                       ]),
             ],
         },
         {
-            title: isEnglish ? "Contact" : "Contacto",
+            title: isEnglish ? "" : "",
             items: [
                 ...(isEnglish
                     ? [
-                          "Contact us",
-                          "Request a quote",
-                          "geral@tvdesk.pt",
-                          "Lisbon / Portugal",
+                          "",
+                          "",
+                          "",
+                          "",
                       ]
                     : [
-                          "Fale connosco",
-                          "Pedir orçamento",
-                          "geral@tvdesk.pt",
-                          "Portugal",
+                          "",
+                          "",
+                          "",
+                          "",
                       ]),
             ],
         },
@@ -2391,13 +2133,13 @@ function TVDeskFooter({ isEnglish }: { isEnglish: boolean }) {
         "Contact us": "#contactos",
         "Pedir orçamento": "#seja-parceiro",
         "Request a quote": "#seja-parceiro",
-        "geral@tvdesk.pt": "mailto:geral@tvdesk.pt",
+        "geral@aduelacontemporanea.pt": "mailto:geral@aduelacontemporanea.pt",
     }
     const rule = "1px solid #ffffff20"
     return (
         <footer
             ref={container}
-            aria-label="Rodapé TVDesk"
+            aria-label="Rodapé Aduela Contemporânea"
             style={{
                 background: "#080a0d",
                 color: "#f2f3f6",
@@ -2418,7 +2160,7 @@ function TVDeskFooter({ isEnglish }: { isEnglish: boolean }) {
                 >
                     <svg
                         role="img"
-                        aria-label="TVDesk"
+                        aria-label=""
                         viewBox="0 0 300 123"
                         width="140"
                         height="57"
@@ -2500,7 +2242,7 @@ function TVDeskFooter({ isEnglish }: { isEnglish: boolean }) {
                     }}
                 >
                     <span style={{ fontSize: 11, color: "#7e8792" }}>
-                        © TVDesk
+                        © Aduela Contemporânea
                     </span>
                     <div
                         style={{
@@ -2511,13 +2253,11 @@ function TVDeskFooter({ isEnglish }: { isEnglish: boolean }) {
                     >
                         {[
                             {
-                                label: isEnglish
-                                    ? "Privacy Policy"
-                                    : "Política de Privacidade",
+                                label: isEnglish ? "" : "",
                                 href: "/legal#privacidade",
                             },
                             {
-                                label: isEnglish ? "Terms" : "Termos",
+                                label: isEnglish ? "" : "",
                                 href: "/legal#termos",
                             },
                             {
@@ -2525,15 +2265,11 @@ function TVDeskFooter({ isEnglish }: { isEnglish: boolean }) {
                                 href: "/legal#cookies",
                             },
                             {
-                                label: isEnglish
-                                    ? "Legal information"
-                                    : "Informação legal",
+                                label: isEnglish ? "" : "",
                                 href: "/legal#legal",
                             },
                             {
-                                label: isEnglish
-                                    ? "Complaints Book"
-                                    : "Livro de Reclamações",
+                                label: isEnglish ? "" : "",
                                 href: "https://www.livroreclamacoes.pt",
                             },
                         ].map((item) => (
