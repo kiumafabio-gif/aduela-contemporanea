@@ -156,7 +156,7 @@ export default function TVDeskSite() {
         padding: "8px clamp(4px,1.4vw,18px)",
     }
     const glass =
-        "linear-gradient(125deg,#071b2b 0%,#0e3452 24%,#126563 48%,#38cfa0 67%,#116c68 82%,#061a29 100%)"
+        "linear-gradient(125deg,#071b2b 0%,#0e3452 24%,#654412 48%,#CF9338 67%,#6C4811 82%,#061a29 100%)"
     return (
         <>
             <div
@@ -321,9 +321,9 @@ export default function TVDeskSite() {
  .tv-top-links { display:flex; align-items:center; justify-content:center; gap:clamp(2px,1.3vw,18px); white-space:nowrap; }
  .tv-app-link { text-decoration:none; line-height:1.25; padding:7px 10px; border-radius:999px; }
 
- .tv-app-link { color:#0c171b; background:#e4f7ef; font-weight:650; }
+ .tv-app-link { color:#0c171b; background:#F7EFE4; font-weight:650; }
 
- .tv-app-link:hover,.tv-app-link:focus-visible { background:#c5f2e2; }
+ .tv-app-link:hover,.tv-app-link:focus-visible { background:#F2E0C5; }
  @container (max-width: 700px) { .tv-top-links { margin-left:50px; gap:1px; } .tv-top-links > button,.tv-app-link { padding-inline:5px !important; } }
  .aduela-language { position:absolute; right:clamp(8px,3vw,42px); top:0; height:48px; display:flex; align-items:center; gap:10px; font:inherit; font-size:12px; white-space:nowrap; }
  @container (max-width: 700px) { .aduela-language { top:48px; height:28px; gap:8px; font-size:10px; } }
@@ -792,7 +792,7 @@ export default function TVDeskSite() {
                     <style>{`
                         .tv-driver-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; list-style:none; margin:30px 0 0; padding:0; }
                         @container tv-drivers (max-width:480px) { .tv-driver-grid { grid-template-columns:minmax(0,1fr); gap:10px; } }
-                        .tv-driver-tile { --glass-light:133,177,193; color:#f4fbfb; position:relative; isolation:isolate; overflow:hidden; min-width:0; padding:clamp(22px,3.3vw,36px); border-radius:20px; border:1px solid rgba(var(--glass-light),.24); background:linear-gradient(148deg,rgba(var(--glass-light),.095),transparent 50%),rgba(0,4,5,.96); backdrop-filter:blur(12px); box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 12px 24px rgba(0,0,0,.24); }
+                        .tv-driver-tile { --glass-light:133,177,193; color:#FBF8F4; position:relative; isolation:isolate; overflow:hidden; min-width:0; padding:clamp(22px,3.3vw,36px); border-radius:20px; border:1px solid rgba(var(--glass-light),.24); background:linear-gradient(148deg,rgba(var(--glass-light),.095),transparent 50%),rgba(0,4,5,.96); backdrop-filter:blur(12px); box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 12px 24px rgba(0,0,0,.24); }
                         .tv-driver-tile:first-child { --glass-light:99,238,184; border-color:rgba(var(--glass-light),.64); }
                         .tv-driver-tile::before { content:""; display:block; width:38px; height:2px; margin-bottom:17px; background:linear-gradient(90deg,rgba(var(--glass-light),.95),transparent); }
                         .tv-driver-tile::after { content:""; position:absolute; z-index:-1; inset:0; pointer-events:none; background:linear-gradient(145deg,transparent 35%,rgba(var(--glass-light),.15) 50%,transparent 65%); opacity:.3; }
@@ -846,7 +846,7 @@ export default function TVDeskSite() {
                                 </h3>
                                 <p
                                     style={{
-                                        color: "#c7ddd8",
+                                        color: "#DDD4C7",
                                         margin: 0,
                                         fontSize: 16,
                                         lineHeight: 1.58,
@@ -986,7 +986,7 @@ export default function TVDeskSite() {
                                     margin: 0,
                                     display: "grid",
                                     gap: 14,
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     fontSize: 16,
                                     lineHeight: 1.58,
                                 }}
@@ -994,7 +994,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1009,7 +1009,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1046,7 +1046,7 @@ export default function TVDeskSite() {
                                     margin: 0,
                                     display: "grid",
                                     gap: 14,
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     fontSize: 16,
                                     lineHeight: 1.58,
                                 }}
@@ -1054,7 +1054,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1072,7 +1072,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1150,7 +1150,7 @@ export default function TVDeskSite() {
                             "Monthly, no lock-in. Change or cancel whenever you want. The higher the plan, the higher you appear in the Market."
                         )}
                     </p>
-                    <style>{".tv-plan-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; list-style:none; margin:30px 0 0; padding:0; } @container tv-drivers (max-width:720px) { .tv-plan-grid { grid-template-columns:minmax(0,1fr); gap:10px; } } .tv-plan-tile ul { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:7px; } .tv-plan-tile li { font-size:15px; line-height:1.45; color:#c7ddd8; padding-left:16px; position:relative; } .tv-plan-tile li::before { content:'·'; position:absolute; left:4px; color:#63eeb8; } .tv-plan-cta { display:inline-block; margin-top:18px; padding:11px 20px; border-radius:999px; font-size:15px; font-weight:600; text-decoration:none; color:#04120d; background:#63eeb8; } .tv-plan-note { margin-top:18px; border-radius:20px; border:1px solid #d8e4ea; background:#f6fafc; padding:clamp(20px,3vw,30px); }"}</style>
+                    <style>{".tv-plan-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; list-style:none; margin:30px 0 0; padding:0; } @container tv-drivers (max-width:720px) { .tv-plan-grid { grid-template-columns:minmax(0,1fr); gap:10px; } } .tv-plan-tile ul { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:7px; } .tv-plan-tile li { font-size:15px; line-height:1.45; color:#DDD4C7; padding-left:16px; position:relative; } .tv-plan-tile li::before { content:'·'; position:absolute; left:4px; color:#EEB663; } .tv-plan-cta { display:inline-block; margin-top:18px; padding:11px 20px; border-radius:999px; font-size:15px; font-weight:600; text-decoration:none; color:#120C04; background:#EEB663; } .tv-plan-note { margin-top:18px; border-radius:20px; border:1px solid #d8e4ea; background:#f6fafc; padding:clamp(20px,3vw,30px); }"}</style>
                     <ul className="tv-plan-grid">
                         {[
                             [
@@ -1277,7 +1277,7 @@ export default function TVDeskSite() {
                                     <span
                                         style={{
                                             fontSize: 15,
-                                            color: "#c7ddd8",
+                                            color: "#DDD4C7",
                                         }}
                                     >
                                         {t(" / mês", " / month")}
@@ -1287,7 +1287,7 @@ export default function TVDeskSite() {
                                     style={{
                                         margin: "4px 0 0",
                                         fontSize: 13,
-                                        color: "#9fb2ad",
+                                        color: "#B2AA9F",
                                     }}
                                 >
                                     {iva}
@@ -1344,7 +1344,7 @@ export default function TVDeskSite() {
                             )}
                             <a
                                 href="/legal#condicoes-planos"
-                                style={{ color: "#1a7a6e" }}
+                                style={{ color: "#7A541A" }}
                             >
                                 {t(
                                     "Condições dos Planos e Serviços Pagos",
@@ -1354,7 +1354,7 @@ export default function TVDeskSite() {
                             {" · "}
                             <a
                                 href="/legal#condicoes-pagamento"
-                                style={{ color: "#1a7a6e" }}
+                                style={{ color: "#7A541A" }}
                             >
                                 {t(
                                     "Condições de Serviço e Pagamento",
@@ -1495,7 +1495,7 @@ export default function TVDeskSite() {
                                     margin: 0,
                                     display: "grid",
                                     gap: 14,
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     fontSize: 16,
                                     lineHeight: 1.58,
                                 }}
@@ -1503,7 +1503,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1521,7 +1521,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1539,7 +1539,7 @@ export default function TVDeskSite() {
                                 <li>
                                     <strong
                                         style={{
-                                            color: "#f4fbfb",
+                                            color: "#FBF8F4",
                                             fontWeight: 550,
                                         }}
                                     >
@@ -1562,8 +1562,8 @@ export default function TVDeskSite() {
                                     marginTop: 24,
                                     padding: "10px 16px",
                                     borderRadius: 999,
-                                    border: "1px solid #74cdb4",
-                                    color: "#b6ffe9",
+                                    border: "1px solid #CDA974",
+                                    color: "#FFE2B6",
                                     textDecoration: "underline",
                                     textUnderlineOffset: 4,
                                 }}
@@ -1582,7 +1582,7 @@ export default function TVDeskSite() {
                                 {t("Anúncio grátis", "Free ad")}
                             </h3>
                             <p style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>{t("0 €", "€0")}</p>
-                            <p style={{ margin: "4px 0 0", fontSize: 13, color: "#9fb2ad" }}>
+                            <p style={{ margin: "4px 0 0", fontSize: 13, color: "#B2AA9F" }}>
                                 {t("Sem custos, sem prazo", "No cost, no time limit")}
                             </p>
                             <ul>
@@ -1599,7 +1599,7 @@ export default function TVDeskSite() {
                                 {t("Destaque de anúncio", "Ad highlight")}
                             </h3>
                             <p style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>{t("desde 4,99 €", "from €4.99")}</p>
-                            <p style={{ margin: "4px 0 0", fontSize: 13, color: "#9fb2ad" }}>
+                            <p style={{ margin: "4px 0 0", fontSize: 13, color: "#B2AA9F" }}>
                                 {t("IVA incluído · pagamento único, sem renovação", "VAT included · one-off payment, no renewal")}
                             </p>
                             <ul>
@@ -1763,7 +1763,7 @@ export default function TVDeskSite() {
                     >
                         FAQ
                     </h2>
-                    <style>{".tv-faq { margin:24px 0 0; display:grid; gap:10px; } .tv-faq details { border:1px solid #dde7ec; border-radius:18px; background:#fbfdfe; padding:16px 20px; } .tv-faq summary { cursor:pointer; font-size:17px; font-weight:600; color:#090b0d; list-style:none; } .tv-faq summary::-webkit-details-marker { display:none; } .tv-faq summary::after { content:'+'; float:right; color:#1a7a6e; font-weight:400; } .tv-faq details[open] summary::after { content:'–'; } .tv-faq p { margin:12px 0 0; font-size:15px; line-height:1.6; color:#3c4a52; }"}</style>
+                    <style>{".tv-faq { margin:24px 0 0; display:grid; gap:10px; } .tv-faq details { border:1px solid #dde7ec; border-radius:18px; background:#fbfdfe; padding:16px 20px; } .tv-faq summary { cursor:pointer; font-size:17px; font-weight:600; color:#090b0d; list-style:none; } .tv-faq summary::-webkit-details-marker { display:none; } .tv-faq summary::after { content:'+'; float:right; color:#7A541A; font-weight:400; } .tv-faq details[open] summary::after { content:'–'; } .tv-faq p { margin:12px 0 0; font-size:15px; line-height:1.6; color:#3c4a52; }"}</style>
                     <div className="tv-faq">
                         {[
                             [
@@ -1862,7 +1862,7 @@ export default function TVDeskSite() {
                     >
                         <a
                             href="/legal#privacidade"
-                            style={{ color: "#1a7a6e" }}
+                            style={{ color: "#7A541A" }}
                         >
                             {t(
                                 "Saiba mais na Política de Privacidade",
@@ -1924,7 +1924,7 @@ export default function TVDeskSite() {
                             </h3>
                             <p
                                 style={{
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     margin: 0,
                                     fontSize: 16,
                                     lineHeight: 1.5,
@@ -1955,7 +1955,7 @@ export default function TVDeskSite() {
                             </h3>
                             <p
                                 style={{
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     margin: 0,
                                     fontSize: 16,
                                     lineHeight: 1.5,
@@ -1989,7 +1989,7 @@ export default function TVDeskSite() {
                             </h3>
                             <p
                                 style={{
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     margin: 0,
                                     fontSize: 16,
                                     lineHeight: 1.5,
@@ -2015,7 +2015,7 @@ export default function TVDeskSite() {
                             </h3>
                             <p
                                 style={{
-                                    color: "#c7ddd8",
+                                    color: "#DDD4C7",
                                     margin: 0,
                                     fontSize: 16,
                                     lineHeight: 1.5,
@@ -2170,7 +2170,7 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
 
     return (
         <form onSubmit={enviar} noValidate>
-            <style>{".tv-form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:26px; } @container tv-drivers (max-width:620px) { .tv-form { grid-template-columns:minmax(0,1fr); } } .tv-form label { display:block; font-size:13px; color:#a7b1bd; margin-bottom:6px; } .tv-form input, .tv-form select, .tv-form textarea { width:100%; box-sizing:border-box; font:inherit; font-size:16px; color:#f2f3f6; background:rgba(255,255,255,.04); border:1px solid #ffffff26; border-radius:14px; padding:12px 14px; } .tv-form input:focus, .tv-form select:focus, .tv-form textarea:focus { outline:none; border-color:#63eeb8; } .tv-form select option { color:#0b1117; } .tv-form .span2 { grid-column:1/-1; } .tv-consent { display:flex; gap:10px; align-items:flex-start; font-size:14px; line-height:1.5; color:#b8c2cc; margin-top:16px; } .tv-consent input { width:18px; height:18px; flex:0 0 auto; margin-top:2px; } .tv-send { margin-top:18px; padding:13px 26px; border:none; border-radius:999px; font:inherit; font-size:16px; font-weight:600; color:#04120d; background:#63eeb8; cursor:pointer; } .tv-send[disabled] { opacity:.6; cursor:default; } .tv-msg { margin-top:14px; font-size:15px; }"}</style>
+            <style>{".tv-form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:26px; } @container tv-drivers (max-width:620px) { .tv-form { grid-template-columns:minmax(0,1fr); } } .tv-form label { display:block; font-size:13px; color:#a7b1bd; margin-bottom:6px; } .tv-form input, .tv-form select, .tv-form textarea { width:100%; box-sizing:border-box; font:inherit; font-size:16px; color:#f2f3f6; background:rgba(255,255,255,.04); border:1px solid #ffffff26; border-radius:14px; padding:12px 14px; } .tv-form input:focus, .tv-form select:focus, .tv-form textarea:focus { outline:none; border-color:#EEB663; } .tv-form select option { color:#0b1117; } .tv-form .span2 { grid-column:1/-1; } .tv-consent { display:flex; gap:10px; align-items:flex-start; font-size:14px; line-height:1.5; color:#b8c2cc; margin-top:16px; } .tv-consent input { width:18px; height:18px; flex:0 0 auto; margin-top:2px; } .tv-send { margin-top:18px; padding:13px 26px; border:none; border-radius:999px; font:inherit; font-size:16px; font-weight:600; color:#120C04; background:#EEB663; cursor:pointer; } .tv-send[disabled] { opacity:.6; cursor:default; } .tv-msg { margin-top:14px; font-size:15px; }"}</style>
             <div className="tv-form">
                 <div>
                     <label htmlFor="p-empresa">
@@ -2253,7 +2253,7 @@ function FormularioParceiro({ isEnglish }: { isEnglish: boolean }) {
             {aviso ? (
                 <p
                     className="tv-msg"
-                    style={{ color: estado === "ok" ? "#63eeb8" : "#ff9f9f" }}
+                    style={{ color: estado === "ok" ? "#EEB663" : "#ff9f9f" }}
                 >
                     {aviso}
                 </p>
