@@ -185,7 +185,8 @@ export default function TVDeskSite() {
                         ref={navRef}
                         onPointerMove={(e) => light(e.clientX)}
                         aria-label="Navegação principal"
-                        onPointerLeave={() => {
+                        onPointerLeave={(e) => {
+                            if (e.pointerType !== "mouse") return
                             setOpen(false)
                             setHover(-1)
                         }}
@@ -305,16 +306,6 @@ export default function TVDeskSite() {
                                 </button>
                             ))}
 
-                            <a
-                                className="tv-app-link"
-                                href="#app"
-                                onClick={() => {
-                                    setOpen(false)
-                                    setHover(-1)
-                                }}
-                            >
-                                {t("Baixar APP", "Download app")}
-                            </a>
                         </div>
                         <style>{`
  .aduela-top-navigation { container-type: inline-size; }
@@ -586,7 +577,7 @@ export default function TVDeskSite() {
                                     "translateY(" + (1 - reveal) * 32 + "px)",
                             }}
                         >
-                            TVDesk
+                            Aduela Contemporânea
                         </div>
                         <div
                             aria-hidden
