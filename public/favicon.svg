@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TVDesk">
+  <rect width="512" height="512" rx="104" fill="#080a0d"/>
+  <g transform="translate(18,148) scale(1.63)">
+    <path transform="translate(12 5) scale(.7504 1.12)"
+      d="M7 82h31q6 0 9-6l4-8q2-4 4 2l6 19q2 5 4-1l7-24q2-7 4 0l8 31q2 9 5-1l9-39q2-8 4 1l10 45q2 10 5-2l8-30q2-6 4 1l4 12h17l24-59q2-5 4 0l24 59h11q6 0 9-7l7-16q2-5 4 1l9 30q2 7 5-1l7-19q2-6 4 0l5 12h14q5 0 8-6l4-8q2-4 4 2l6 15q2 5 5-3l5-10q2-4 5 1l5 9h44"
+      fill="none" stroke="#e8f3fa" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
