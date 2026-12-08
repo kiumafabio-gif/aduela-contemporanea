@@ -17,7 +17,7 @@ function App() {
         window.addEventListener("popstate", ler)
         return () => window.removeEventListener("popstate", ler)
     }, [])
-    React.useEffect(() => { document.title = legal ? "TVDesk · Informação legal" : "TVDesk · Motoristas TVDE e frotas de confiança" }, [legal])
+    React.useEffect(() => { document.title = legal ? "Aduela Contemporânea · Informação legal" : "Aduela Contemporânea" }, [legal])
     return legal ? <TVDeskLegal /> : <TVDeskSite />
 }
 
