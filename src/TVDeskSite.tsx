@@ -587,7 +587,7 @@ export default function TVDeskSite() {
                                 pointerEvents: "none",
                                 opacity: enter * 0.92,
                                 background:
-                                    "linear-gradient(151deg,transparent 37%,#36689b12 43%,#4775a940 48%,#75addf70 51%,#a6daff8a 52%,#6dade944 54%,#3d6fa416 59%,transparent 64%)",
+                                    "linear-gradient(151deg,transparent 37%,#9b693612 43%,#a9754740 48%,#dfad7570 51%,#ffdaa68a 52%,#e9ad6d44 54%,#a46f3d16 59%,transparent 64%)",
                                 filter: "blur(9px)",
                                 transform:
                                     "translateY(" + (14 - merge * 24) + "px)",
